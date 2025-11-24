@@ -1,0 +1,167 @@
+╔══════════════════════════════════════════════════════════════════════╗
+║             AI CANVAS STUDIO - FILE COPY CHECKLIST                   ║
+║                   Total Files to Copy: 57                             ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ ROOT FILES (3)                                                      │
+└─────────────────────────────────────────────────────────────────────┘
+  [ ] App.tsx
+  [ ] README.md
+  [ ] Attributions.md
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ STYLES (1)                                                          │
+└─────────────────────────────────────────────────────────────────────┘
+  [ ] styles/globals.css
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ MAIN COMPONENTS (5)                                                 │
+└─────────────────────────────────────────────────────────────────────┘
+  [ ] components/ArtifactToolbar.tsx
+  [ ] components/CodeEditor.tsx
+  [ ] components/LivePreview.tsx
+  [ ] components/PromptPanel.tsx
+  [ ] components/ValidationAlert.tsx
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ FIGMA COMPONENTS (1)                                                │
+└─────────────────────────────────────────────────────────────────────┘
+  [ ] components/figma/ImageWithFallback.tsx
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ UI COMPONENTS (47) - Copy entire /components/ui/ folder            │
+└─────────────────────────────────────────────────────────────────────┘
+
+Layout & Structure (9)
+  [ ] components/ui/accordion.tsx
+  [ ] components/ui/aspect-ratio.tsx
+  [ ] components/ui/card.tsx
+  [ ] components/ui/collapsible.tsx
+  [ ] components/ui/resizable.tsx
+  [ ] components/ui/scroll-area.tsx
+  [ ] components/ui/separator.tsx
+  [ ] components/ui/sidebar.tsx
+  [ ] components/ui/tabs.tsx
+
+Navigation (4)
+  [ ] components/ui/breadcrumb.tsx
+  [ ] components/ui/menubar.tsx
+  [ ] components/ui/navigation-menu.tsx
+  [ ] components/ui/pagination.tsx
+
+Feedback & Overlays (9)
+  [ ] components/ui/alert.tsx
+  [ ] components/ui/alert-dialog.tsx
+  [ ] components/ui/dialog.tsx
+  [ ] components/ui/drawer.tsx
+  [ ] components/ui/hover-card.tsx
+  [ ] components/ui/popover.tsx
+  [ ] components/ui/sheet.tsx
+  [ ] components/ui/sonner.tsx
+  [ ] components/ui/tooltip.tsx
+
+Forms & Inputs (13)
+  [ ] components/ui/button.tsx
+  [ ] components/ui/calendar.tsx
+  [ ] components/ui/checkbox.tsx
+  [ ] components/ui/command.tsx
+  [ ] components/ui/form.tsx
+  [ ] components/ui/input.tsx
+  [ ] components/ui/input-otp.tsx
+  [ ] components/ui/label.tsx
+  [ ] components/ui/radio-group.tsx
+  [ ] components/ui/select.tsx
+  [ ] components/ui/slider.tsx
+  [ ] components/ui/switch.tsx
+  [ ] components/ui/textarea.tsx
+
+Display & Data (7)
+  [ ] components/ui/avatar.tsx
+  [ ] components/ui/badge.tsx
+  [ ] components/ui/carousel.tsx
+  [ ] components/ui/chart.tsx
+  [ ] components/ui/progress.tsx
+  [ ] components/ui/skeleton.tsx
+  [ ] components/ui/table.tsx
+
+Menus (2)
+  [ ] components/ui/context-menu.tsx
+  [ ] components/ui/dropdown-menu.tsx
+
+Controls (2)
+  [ ] components/ui/toggle.tsx
+  [ ] components/ui/toggle-group.tsx
+
+Utilities (2)
+  [ ] components/ui/use-mobile.ts
+  [ ] components/ui/utils.ts
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ GUIDELINES (1)                                                      │
+└─────────────────────────────────────────────────────────────────────┘
+  [ ] guidelines/Guidelines.md
+
+═══════════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ FILES TO CREATE (9 new files)                                      │
+└─────────────────────────────────────────────────────────────────────┘
+  [ ] package.json
+  [ ] index.html
+  [ ] main.tsx
+  [ ] vite.config.ts
+  [ ] tsconfig.json
+  [ ] tsconfig.node.json
+  [ ] .gitignore
+  [ ] .eslintrc.cjs
+  [ ] LICENSE
+
+═══════════════════════════════════════════════════════════════════════
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ FINAL STEPS                                                         │
+└─────────────────────────────────────────────────────────────────────┘
+  [ ] Run: npm install
+  [ ] Run: npm run dev
+  [ ] Test app locally
+  [ ] Run: git init
+  [ ] Run: git add .
+  [ ] Run: git commit -m "Initial commit"
+  [ ] Create GitHub repository
+  [ ] Run: git remote add origin [URL]
+  [ ] Run: git push -u origin main
+  [ ] Verify on GitHub
+  [ ] (Optional) Deploy to Vercel
+
+═══════════════════════════════════════════════════════════════════════
+
+QUICK TERMINAL COMMANDS:
+------------------------
+mkdir ai-canvas-studio && cd ai-canvas-studio
+mkdir -p components/ui components/figma styles guidelines
+[Copy all files]
+npm install
+npm run dev
+git init
+git add .
+git commit -m "Initial commit - AI Canvas Studio"
+git remote add origin https://github.com/YOUR_USERNAME/ai-canvas-studio.git
+git push -u origin main
+
+═══════════════════════════════════════════════════════════════════════
+
+REFERENCE DOCUMENTS:
+--------------------
+📋 FILE_MANIFEST.md     - Complete file listing with descriptions
+📖 EXPORT_GUIDE.md      - Detailed export instructions
+⚡ QUICK_START.md       - 5-minute quick start guide
+🚀 GITHUB_SETUP.md      - Step-by-step GitHub setup
+📝 README.md            - Project documentation
+
+═══════════════════════════════════════════════════════════════════════
+
+TOTAL FILES: 57 to copy + 9 to create = 66 files
+Estimated time: 10-15 minutes
+
+Good luck! 🚀
